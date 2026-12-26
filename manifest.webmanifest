@@ -1,6 +1,6 @@
 {
-  "name": "Basket 3D",
-  "short_name": "Basket 3D",
+  "name": "Juego Baloncesto 3D",
+  "short_name": "Juego Baloncesto 3D",
   "start_url": "./",
   "display": "fullscreen",
   "orientation": "landscape",
